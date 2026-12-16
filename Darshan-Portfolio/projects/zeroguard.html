@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SEO:start -->
+  <title>ZeroGuard: Zero-Day Attack Detection with GNNs | Darshan Ganjare</title>
+  <meta name="description" content="Final-year project: AI-assisted cybersecurity using Graph Neural Networks and the CICIDS dataset to analyze network traffic and flag suspicious behavior.">
+  <meta name="author" content="Darshan Ganjare">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Darshan Ganjare | Portfolio">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="ZeroGuard: Zero-Day Attack Detection with GNNs | Darshan Ganjare">
+  <meta property="og:description" content="Final-year project: AI-assisted cybersecurity using Graph Neural Networks and the CICIDS dataset to analyze network traffic and flag suspicious behavior.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ZeroGuard: Zero-Day Attack Detection with GNNs | Darshan Ganjare">
+  <meta name="twitter:description" content="Final-year project: AI-assisted cybersecurity using Graph Neural Networks and the CICIDS dataset to analyze network traffic and flag suspicious behavior.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CreativeWork","name":"AI-Based Zero-Day Attack Detection Using Graph Neural Networks","description":"Final-year project: AI-assisted cybersecurity using Graph Neural Networks and the CICIDS dataset to analyze network traffic and flag suspicious behavior.","author":{"@type":"Person","name":"Darshan Ganjare"},"inLanguage":"en"}]}</script>
+  <!-- SEO:end -->
+  <meta name="theme-color" content="#090B18">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="tf-page" id="top">
+  <a class="skip-link" href="#problem">Skip to content</a>
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="../index.html" class="brand" aria-label="Darshan Ganjare, home">
+        <span class="logo">DG</span><span class="brand-name">Darshan Ganjare</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#skills">Skills</a></li>
+        <li><a href="../index.html#projects" class="active">Projects</a></li>
+        <li><a href="../index.html#experience">Internship</a></li>
+        <li><a href="../index.html#certifications">Certificates</a></li>
+        <li><a href="../index.html#education">Education</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+    <section class="tf-hero" aria-labelledby="tf-title">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="container tf-hero-grid">
+        <div>
+          <span class="badge reveal"><span class="badge-code">&lt;/&gt;</span> Final-Year Project</span>
+          <h1 id="tf-title" class="reveal">AI-Based Zero-Day Attack Detection Using Graph Neural Networks</h1>
+          <p class="tf-sub reveal">An AI-driven cybersecurity approach that uses Graph Neural Networks to analyze network communication patterns, monitor device relationships, and identify potentially suspicious behavior associated with unknown cyber threats.</p>
+          <p class="tf-intro reveal">The project combines the CICIDS network intrusion dataset, graph-based representation of devices and their connections, GNN-based analysis and a React monitoring interface.</p>
+          <div class="btn-row reveal"><a class="btn btn-primary" href="../index.html#projects">&larr; Back to Portfolio</a><a class="btn btn-outline" href="#gallery">View Gallery</a></div>
+        </div>
+        <div class="reveal"><button type="button" class="tf-shot zoom" data-caption="Live Network View: devices and addresses are drawn as nodes and the traffic between them as connections. Hosts marked suspicious are highlighted, with a legend for private network, external, suspicious and traffic." aria-label="View larger: Live network view graph with suspicious hosts highlighted and a legend for private network, external, suspicious and traffic"><img src="../assets/images/projects/zero-day/network-graph.webp" alt="Live network view graph with suspicious hosts highlighted and a legend for private network, external, suspicious and traffic" width="1600" height="711" fetchpriority="high" decoding="async"></button></div>
+      </div>
+    </section>
+
+    <section class="section" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">The problem</span><h2 id="problem-title">Problem <span class="grad">Statement</span></h2></header>
+        <div class="tf-prose reveal">
+          <ul class="tf-list">
+            <li>Traditional intrusion detection systems often depend on known attack signatures or predefined detection rules.</li>
+            <li>Zero-day attacks exploit previously unknown vulnerabilities, making signature-based detection challenging.</li>
+            <li>Modern networks contain multiple interconnected devices communicating continuously.</li>
+            <li>Unusual communication patterns, unexpected device interactions, and abnormal network behavior may indicate potential security threats.</li>
+            <li>Conventional approaches may not adequately capture the complex relationships between devices and network connections.</li>
+          </ul>
+          <div class="callout"><h3>Problem Statement</h3><p>There is a need for an intelligent approach that analyzes network relationships and detects suspicious behavior, including potentially unknown threats. This project explores such an approach using Graph Neural Networks, and does not claim to detect every zero-day attack with certainty.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section alt" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Project overview</span><h2 id="overview-title">How the project <span class="grad">works</span></h2></header>
+        <div class="grid-2">
+          <article class="card skill reveal"><span class="ico">DS</span><h3>Dataset</h3><p class="note" style="margin:0">CICIDS (Canadian Institute for Cybersecurity Intrusion Detection System dataset). It provides recorded network traffic containing normal and attack-related activity, and is the basis for analyzing traffic patterns and developing the detection approach. It is a recorded dataset, not a live traffic feed.</p></article>
+          <article class="card skill reveal"><span class="ico">TC</span><h3>Core technology</h3><ul class="tags"><li>Graph Neural Networks</li><li>Artificial Intelligence and Machine Learning</li><li>React-based frontend</li><li>Device connection monitoring interface</li></ul></article>
+        </div>
+        <h3 class="tf-sub-h reveal">Conceptual workflow</h3>
+        <ol class="steps tf-prose"><li class="reveal">Network traffic data is obtained from the CICIDS dataset.</li><li class="reveal">Relevant network traffic information is processed to identify devices and their communication relationships.</li><li class="reveal">A graph representation is used: devices are nodes and their communication relationships are edges.</li><li class="reveal">Graph Neural Network techniques learn relationships and patterns between connected devices.</li><li class="reveal">The system analyzes network behavior to identify unusual communication patterns and potentially suspicious activity.</li><li class="reveal">The frontend provides a monitoring interface to visualize device connections and their status.</li></ol>
+        <div class="tf-prose reveal"><p>A GNN is useful here because it can learn from both the features of individual devices and the relationships between connected devices, instead of looking at each traffic record on its own.</p></div>
+        <div class="note-box reveal"><strong>Dataset analysis and monitoring are different things.</strong> CICIDS is a recorded dataset used for analysis and development. The monitoring interface in the screenshots shows devices and recent network events from a locally running backend (the Settings page shows a local API endpoint). This page does not claim deployment on an enterprise network or results from real-world threat detection.</div>
+        <figure class="tf-fig narrow reveal"><button type="button" class="zoom" data-caption="Project structure in VS Code: a React front end (pages such as Network Activity, Reports, Response Actions, Settings and Threat Detection, plus an API service) and a Python file, main.py." aria-label="View larger: VS Code explorer showing a React front end with pages and services folders and a Python file, main.py"><img src="../assets/images/projects/zero-day/project-structure.webp" alt="VS Code explorer showing a React front end with pages and services folders and a Python file, main.py" width="570" height="720" loading="lazy" decoding="async"></button><figcaption>Project structure in VS Code: a React front end (pages such as Network Activity, Reports, Response Actions, Settings and Threat Detection, plus an API service) and a Python file, main.py.</figcaption></figure>
+      </div>
+    </section>
+    <section class="section" id="analytics" aria-labelledby="analytics-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Data analytics</span><h2 id="analytics-title">Dataset and <span class="grad">data analytics</span></h2></header>
+        <h3 class="tf-sub-h reveal">1. CICIDS Dataset Analysis</h3>
+        <div class="tf-prose reveal"><ul class="tf-list"><li>CICIDS network traffic data gives the project recorded network flows to study.</li><li>Analyzing network flow information shows how devices communicate: who talks to whom, over which protocol, and with what traffic volume.</li><li>Records are labelled as normal or attack-related, which helps distinguish typical behavior from attack activity.</li></ul></div>
+        <h3 class="tf-sub-h reveal">2. Data Preprocessing</h3>
+        <div class="tf-prose reveal"><p>These are the preprocessing concepts in the methodology. This page does not state which steps were applied in the final implementation.</p><ul class="tf-list"><li>Handling missing or invalid values.</li><li>Removing duplicate records where appropriate.</li><li>Selecting relevant network traffic features.</li><li>Encoding categorical values where required.</li><li>Feature scaling or normalization where required.</li><li>Preparing data for graph construction and model training.</li></ul></div>
+        <h3 class="tf-sub-h reveal">3. Feature Analysis</h3>
+        <div class="tf-prose reveal"><p>Network flow records describe each connection through features such as:</p></div>
+        <ul class="tags reveal"><li>Source and destination IP addresses</li><li>Source and destination ports</li><li>Protocol information</li><li>Flow duration</li><li>Packet-related statistics</li><li>Forward and backward traffic characteristics</li><li>Other network flow attributes in the dataset</li></ul>
+        <h3 class="tf-sub-h reveal">4. Graph-Based Data Representation</h3>
+        <div class="info-grid" style="margin-top:1rem"><article class="info-card reveal"><span class="ico">N</span><h3>Nodes</h3><p>Devices or network entities are the graph nodes.</p></article><article class="info-card reveal"><span class="ico">E</span><h3>Edges</h3><p>Communication relationships between devices are the graph edges.</p></article><article class="info-card reveal"><span class="ico">A</span><h3>Attributes</h3><p>Node and edge attributes come from relevant network features.</p></article></div>
+        <div class="tf-prose reveal" style="margin-top:1.2rem"><p>Because relationships are part of the data, a device that suddenly talks to unusual peers, or in an unusual way, stands out in the graph. The diagram below is a conceptual illustration, not project output.</p></div>
+        <figure class="concept reveal"><svg viewBox="0 0 620 250" role="img" aria-label="Conceptual graph: devices as nodes connected by communication edges, with one highlighted node showing an unusual pattern">
+<g><line class="cg-edge" x1="110" y1="125" x2="250" y2="60"/><line class="cg-edge" x1="110" y1="125" x2="250" y2="190"/><line class="cg-edge" x1="250" y1="60" x2="400" y2="60"/><line class="cg-edge" x1="250" y1="190" x2="400" y2="190"/><line class="cg-edge" x1="250" y1="60" x2="250" y2="190"/><line class="cg-warn-edge" x1="400" y1="60" x2="530" y2="125"/><line class="cg-warn-edge" x1="400" y1="190" x2="530" y2="125"/><line class="cg-edge" x1="400" y1="60" x2="400" y2="190"/></g>
+<g><circle class="cg-node" cx="110" cy="125" r="24"/><circle class="cg-node" cx="250" cy="60" r="24"/><circle class="cg-node" cx="250" cy="190" r="24"/><circle class="cg-node" cx="400" cy="60" r="24"/><circle class="cg-node" cx="400" cy="190" r="24"/><circle class="cg-warn" cx="530" cy="125" r="28"/></g>
+<g><text x="110" y="168">Device A</text><text x="250" y="28">Device B</text><text x="250" y="236">Device C</text><text x="400" y="28">Device D</text><text x="400" y="236">Device E</text><text x="530" y="176">Unusual pattern</text></g></svg><figcaption>Conceptual illustration: devices as nodes, communication as edges, and an unusual pattern highlighted.</figcaption></figure>
+        <p class="note-box reveal" style="margin-top:1.2rem">No dataset record counts, training sample counts, feature counts or accuracy figures are claimed on this page.</p>
+      </div>
+    </section>
+    <section class="section alt" id="methods" aria-labelledby="methods-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Analysis and visualization</span><h2 id="methods-title">Analysis and visualization <span class="grad">methods</span></h2></header>
+        <h3 class="tf-sub-h reveal">1. Network Graph Visualization</h3>
+        <div class="tf-prose reveal"><ul class="tf-list"><li>The Live Network View displays the relationship between connected devices and addresses.</li><li>Nodes are devices or addresses; edges are the communication between them.</li><li>Hosts marked as suspicious are highlighted, so communication relationships can be examined visually.</li></ul></div>
+        <figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="Live Network View: devices and addresses are drawn as nodes and the traffic between them as connections. Hosts marked suspicious are highlighted, with a legend for private network, external, suspicious and traffic." aria-label="View larger: Live network view graph with suspicious hosts highlighted and a legend for private network, external, suspicious and traffic"><img src="../assets/images/projects/zero-day/network-graph.webp" alt="Live network view graph with suspicious hosts highlighted and a legend for private network, external, suspicious and traffic" width="1600" height="711" loading="lazy" decoding="async"></button><figcaption>Live Network View: devices and addresses are drawn as nodes and the traffic between them as connections. Hosts marked suspicious are highlighted, with a legend for private network, external, suspicious and traffic.</figcaption></figure>
+        <h3 class="tf-sub-h reveal">2. Device Connection Monitoring</h3>
+        <div class="tf-prose reveal"><ul class="tf-list"><li>The Devices page lists monitored devices with their online status.</li><li>Each device shows a risk label, IP address, MAC address, operating system and last-seen time.</li><li>This lets a user observe which devices are connected and their current status.</li></ul></div>
+        <figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="Devices: monitored devices with online status, a risk label, IP address, MAC address, operating system and last-seen time." aria-label="View larger: Devices page listing monitored computers with online status, risk label, IP address, MAC address, operating system and last seen time"><img src="../assets/images/projects/zero-day/devices.webp" alt="Devices page listing monitored computers with online status, risk label, IP address, MAC address, operating system and last seen time" width="1581" height="743" loading="lazy" decoding="async"></button><figcaption>Devices: monitored devices with online status, a risk label, IP address, MAC address, operating system and last-seen time.</figcaption></figure>
+        <h3 class="tf-sub-h reveal">3. Anomaly Pattern Analysis</h3>
+        <div class="tf-prose reveal"><ul class="tf-list"><li>Unusual communication patterns, such as unexpected device-to-device connections, may indicate suspicious activity.</li><li>GNN-based relationship analysis can add context beyond analyzing individual traffic records, because it considers a device together with the devices it communicates with.</li><li>In the interface, an anomaly appears as an incident (for example a "GNN Network Behavior Anomaly") that can be reviewed in the reports.</li></ul></div>
+        <h3 class="tf-sub-h reveal">4. Monitoring Dashboard</h3>
+        <div class="tf-prose reveal"><p>The interface is organized into the following modules, as shown in the screenshots:</p></div>
+        <ul class="module-list reveal"><li>Dashboard</li><li>Devices</li><li>Network Activity</li><li>Threat Detection</li><li>Incidents</li><li>Response Actions</li><li>Reports</li><li>User Management (admin)</li><li>Settings</li></ul>
+        <div class="tf-prose reveal"><p>The header shows backend status, and the Reports page summarizes network events, threats, incidents and devices, with an incident report that can be printed, saved as PDF or exported as JSON. Admins can manage user accounts and roles.</p></div>
+        <div class="tf-figs-2"><figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="Security Reports: summary counts and an incident report for a selected incident (here a GNN Network Behavior Anomaly), with options to print or save as PDF and export JSON." aria-label="View larger: Security Reports page with summary counts and an incident report for a GNN network behavior anomaly"><img src="../assets/images/projects/zero-day/reports.webp" alt="Security Reports page with summary counts and an incident report for a GNN network behavior anomaly" width="1600" height="746" loading="lazy" decoding="async"></button><figcaption>Security Reports: summary counts and an incident report for a selected incident (here a GNN Network Behavior Anomaly), with options to print or save as PDF and export JSON.</figcaption></figure><figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="User Management (admin): registered accounts with roles and status. A personal e-mail address has been blurred." aria-label="View larger: User Management page listing registered accounts with roles and status, with a personal e-mail address blurred"><img src="../assets/images/projects/zero-day/user-management.webp" alt="User Management page listing registered accounts with roles and status, with a personal e-mail address blurred" width="1600" height="753" loading="lazy" decoding="async"></button><figcaption>User Management (admin): registered accounts with roles and status. A personal e-mail address has been blurred.</figcaption></figure></div>
+      </div>
+    </section>
+    <section class="section" id="solution" aria-labelledby="solution-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Proposed solution</span><h2 id="solution-title">AI-assisted <span class="grad">anomaly detection</span></h2></header>
+        <ol class="pipeline reveal" aria-label="Solution workflow"><li><span>Network Traffic Data</span></li><li><span>Data Preprocessing</span></li><li><span>Graph Construction</span></li><li><span>GNN-Based Feature Learning</span></li><li><span>Anomaly Analysis</span></li><li><span>Monitoring Dashboard</span></li></ol>
+        <ol class="steps tf-prose"><li class="reveal">Network traffic data is collected from the CICIDS dataset for development and analysis.</li><li class="reveal">Relevant network attributes are extracted and prepared.</li><li class="reveal">Network devices and their communication relationships are represented as a graph.</li><li class="reveal">GNN-based feature learning captures relationships and communication patterns.</li><li class="reveal">The detection approach identifies deviations from learned or expected network behavior.</li><li class="reveal">Suspicious patterns can be highlighted for further investigation through the monitoring interface.</li></ol>
+        <h3 class="tf-sub-h reveal">Why a GNN?</h3>
+        <div class="tf-prose reveal"><ul class="tf-list"><li>Approaches that treat each traffic record independently cannot see how a device relates to its neighbors.</li><li>A GNN learns from device features and connections together, so patterns spread across several related devices can be captured.</li><li>This relationship context can make unusual behavior easier to notice and investigate.</li></ul></div>
+        <p class="note-box reveal"><strong>Positioning:</strong> this is an AI-assisted anomaly detection and cybersecurity monitoring approach, not a fully autonomous zero-day prevention system. The interface itself states that a GNN anomaly alone does not trigger automatic blocking.</p>
+        <figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="Settings: security configuration and system status. The interface states that a GNN anomaly alone does not trigger automatic blocking." aria-label="View larger: Settings page with security configuration, system status, database overview and network configuration"><img src="../assets/images/projects/zero-day/settings.webp" alt="Settings page with security configuration, system status, database overview and network configuration" width="1600" height="749" loading="lazy" decoding="async"></button><figcaption>Settings: security configuration and system status. The interface states that a GNN anomaly alone does not trigger automatic blocking.</figcaption></figure>
+      </div>
+    </section>
+    <section class="section alt" id="contribution" aria-labelledby="contribution-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">My role</span><h2 id="contribution-title">My Project <span class="grad">Contribution</span></h2></header>
+        <div class="tf-prose reveal"><ul class="tf-list">
+          <li>Contributed to the development of an AI-based cybersecurity project focused on detecting potentially unknown network threats.</li>
+          <li>Worked on understanding and analyzing the CICIDS network intrusion detection dataset.</li>
+          <li>Contributed to the graph-based representation of network devices and their communication relationships.</li>
+          <li>Worked with the concept of Graph Neural Networks for learning device connection patterns and identifying anomalous behavior.</li>
+          <li>Contributed to the React-based frontend and device connection monitoring interface.</li>
+          <li>Worked on integrating AI/ML-based detection concepts with the project's monitoring and visualization components.</li></ul></div>
+      </div>
+    </section>
+    <section class="section" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Expected benefits</span><h2 id="benefits-title">Expected benefits and <span class="grad">proposed outcomes</span></h2></header>
+        <p class="note-box reveal" style="margin-bottom:1.4rem">These are expected benefits of the approach, not experimentally proven results. No guaranteed zero-day detection or performance improvement is claimed.</p>
+        <div class="info-grid"><article class="info-card reveal"><span class="ico">01</span><h3>Network relationships</h3><p>Improved understanding of network communication relationships.</p></article><article class="info-card reveal"><span class="ico">02</span><h3>Graph-based analysis</h3><p>Ability to analyze device interactions using graph-based representations.</p></article><article class="info-card reveal"><span class="ico">03</span><h3>Unusual patterns</h3><p>Potential identification of unusual network communication patterns.</p></article><article class="info-card reveal"><span class="ico">04</span><h3>Extra context</h3><p>Additional context for detecting potentially unknown or previously unseen threats.</p></article><article class="info-card reveal"><span class="ico">05</span><h3>Visual monitoring</h3><p>Visual monitoring of device connections through the React interface.</p></article><article class="info-card reveal"><span class="ico">06</span><h3>Investigation support</h3><p>Support for cybersecurity monitoring and investigation.</p></article><article class="info-card reveal"><span class="ico">07</span><h3>Room to grow</h3><p>Potential to extend the approach to larger and more complex network environments.</p></article></div>
+      </div>
+    </section>
+    <section class="section alt" id="limitations" aria-labelledby="limitations-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Limitations</span><h2 id="limitations-title">Project <span class="grad">limitations</span></h2></header>
+        <div class="info-grid"><article class="info-card reveal"><span class="ico">01</span><h3>Dataset Dependency</h3><p>The detection approach is developed using CICIDS data, which may not represent every real-world network environment.</p></article><article class="info-card reveal"><span class="ico">02</span><h3>Unseen Attack Complexity</h3><p>Detecting genuinely unknown attacks remains challenging because new threats may exhibit behavior not represented in training data.</p></article><article class="info-card reveal"><span class="ico">03</span><h3>Graph Construction</h3><p>The quality of graph representation depends on the selection of nodes, edges, and network features.</p></article><article class="info-card reveal"><span class="ico">04</span><h3>Model Performance</h3><p>GNN performance depends on dataset quality, feature engineering, model architecture, and training configuration.</p></article><article class="info-card reveal"><span class="ico">05</span><h3>Real-Time Monitoring</h3><p>Actual real-time deployment requires a reliable live traffic collection pipeline and appropriate network permissions.</p></article><article class="info-card reveal"><span class="ico">06</span><h3>Scalability</h3><p>Large networks may introduce computational and graph-processing challenges.</p></article><article class="info-card reveal"><span class="ico">07</span><h3>False Positives and Negatives</h3><p>Anomaly detection may incorrectly flag legitimate behavior or fail to identify some malicious activity.</p></article></div>
+      </div>
+    </section>
+    <section class="section" id="technologies" aria-labelledby="technologies-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Technologies</span><h2 id="technologies-title">Technologies &amp; <span class="grad">Tools</span></h2></header>
+        <p class="note-box reveal" style="margin-bottom:1.4rem">Only technologies confirmed from the project files and screenshots are listed.</p>
+        <div class="grid-3">
+          <article class="card skill reveal"><span class="ico">FE</span><h3>Frontend</h3><ul class="tags"><li>React.js</li><li>Vite</li><li>JavaScript</li><li>CSS</li></ul></article>
+          <article class="card skill reveal"><span class="ico">Py</span><h3>Backend and language</h3><ul class="tags"><li>Python</li></ul></article>
+          <article class="card skill reveal"><span class="ico">AI</span><h3>AI, data and dataset</h3><ul class="tags"><li>Graph Neural Networks</li><li>Artificial Intelligence and Machine Learning</li><li>CICIDS dataset</li></ul></article>
+        </div>
+      </div>
+    </section>
+    <section class="section alt" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Gallery</span><h2 id="gallery-title">Project Implementation <span class="grad">Gallery</span></h2></header>
+        <p class="reveal" style="color:var(--muted);max-width:46rem">Screenshots and a project photo. The application appears under the name "ZeroGuard" in the interface. Click an image to view it larger.</p>
+        <div class="gallery-grid"><figure class="reveal"><button type="button" class="zoom" data-caption="Live Network View: devices and addresses are drawn as nodes and the traffic between them as connections. Hosts marked suspicious are highlighted, with a legend for private network, external, suspicious and traffic." aria-label="View larger: Live network view graph with suspicious hosts highlighted and a legend for private network, external, suspicious and traffic"><img src="../assets/images/projects/zero-day/network-graph.webp" alt="Live network view graph with suspicious hosts highlighted and a legend for private network, external, suspicious and traffic" width="1600" height="711" loading="lazy" decoding="async"></button><figcaption>Live Network View: devices and addresses are drawn as nodes and the traffic between them as connections. Hosts marked suspicious are highlighted, with a legend for private network, external, suspicious and traffic.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="Devices: monitored devices with online status, a risk label, IP address, MAC address, operating system and last-seen time." aria-label="View larger: Devices page listing monitored computers with online status, risk label, IP address, MAC address, operating system and last seen time"><img src="../assets/images/projects/zero-day/devices.webp" alt="Devices page listing monitored computers with online status, risk label, IP address, MAC address, operating system and last seen time" width="1581" height="743" loading="lazy" decoding="async"></button><figcaption>Devices: monitored devices with online status, a risk label, IP address, MAC address, operating system and last-seen time.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="Security Reports: summary counts and an incident report for a selected incident (here a GNN Network Behavior Anomaly), with options to print or save as PDF and export JSON." aria-label="View larger: Security Reports page with summary counts and an incident report for a GNN network behavior anomaly"><img src="../assets/images/projects/zero-day/reports.webp" alt="Security Reports page with summary counts and an incident report for a GNN network behavior anomaly" width="1600" height="746" loading="lazy" decoding="async"></button><figcaption>Security Reports: summary counts and an incident report for a selected incident (here a GNN Network Behavior Anomaly), with options to print or save as PDF and export JSON.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="Settings: security configuration and system status. The interface states that a GNN anomaly alone does not trigger automatic blocking." aria-label="View larger: Settings page with security configuration, system status, database overview and network configuration"><img src="../assets/images/projects/zero-day/settings.webp" alt="Settings page with security configuration, system status, database overview and network configuration" width="1600" height="749" loading="lazy" decoding="async"></button><figcaption>Settings: security configuration and system status. The interface states that a GNN anomaly alone does not trigger automatic blocking.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="User Management (admin): registered accounts with roles and status. A personal e-mail address has been blurred." aria-label="View larger: User Management page listing registered accounts with roles and status, with a personal e-mail address blurred"><img src="../assets/images/projects/zero-day/user-management.webp" alt="User Management page listing registered accounts with roles and status, with a personal e-mail address blurred" width="1600" height="753" loading="lazy" decoding="async"></button><figcaption>User Management (admin): registered accounts with roles and status. A personal e-mail address has been blurred.</figcaption></figure><figure class="reveal"><button type="button" class="zoom contain" data-caption="Project structure in VS Code: a React front end (pages such as Network Activity, Reports, Response Actions, Settings and Threat Detection, plus an API service) and a Python file, main.py." aria-label="View larger: VS Code explorer showing a React front end with pages and services folders and a Python file, main.py"><img src="../assets/images/projects/zero-day/project-structure.webp" alt="VS Code explorer showing a React front end with pages and services folders and a Python file, main.py" width="570" height="720" loading="lazy" decoding="async"></button><figcaption>Project structure in VS Code: a React front end (pages such as Network Activity, Reports, Response Actions, Settings and Threat Detection, plus an API service) and a Python file, main.py.</figcaption></figure></div>
+      </div>
+    </section>
+    <section class="section" id="related" aria-labelledby="related-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Related</span><h2 id="related-title">Research <span class="grad">paper</span></h2></header>
+        <div class="related reveal"><p>A paper on this work, <strong>&ldquo;ZeroDay: Graph Neural Network-Based Detection of Unseen Network Attacks with Risk Assessment and Security Monitoring&rdquo;</strong>, was presented at ICNQC 2026. The certificate is shown in Research &amp; Publications on the portfolio page.</p><a class="btn btn-outline btn-sm" href="../index.html#publications">View the certificate</a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ SECTION 12: FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="f-brand">
+        <a href="../index.html" class="brand" aria-label="Darshan Ganjare, home"><span class="logo">DG</span><span class="brand-name">Darshan Ganjare</span></a>
+        <p class="f-title">Python Developer | Data Analyst | AI/ML Enthusiast</p>
+        <p>Information Technology student building practical solutions with Python, data analytics and artificial intelligence.</p>
+        <div class="socials small">
+          <a href="https://github.com/Darshan3340" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          <a href="https://www.linkedin.com/in/darshan-ganjare-726377334/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56z"/></svg></a>
+          <a href="mailto:darshanganjare002@gmail.com" aria-label="Email Darshan Ganjare"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <nav class="f-col" aria-label="Quick links"><h3>Quick links</h3>
+        <a href="../index.html">Home</a><a href="../index.html#about">About</a><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a></nav>
+      <nav class="f-col" aria-label="Portfolio sections"><h3>Portfolio</h3>
+        <a href="../index.html#experience">Internship</a><a href="../index.html#education">Education</a><a href="../index.html#certifications">Certificates</a><a href="../index.html#achievements">Achievements</a><a href="../index.html#resume">Resume</a></nav>
+      <div class="f-col"><h3>Get in touch</h3>
+        <a href="mailto:darshanganjare002@gmail.com">darshanganjare002@gmail.com</a>
+        <a href="https://github.com/Darshan3340" target="_blank" rel="noopener noreferrer">github.com/Darshan3340</a>
+        <a href="https://www.linkedin.com/in/darshan-ganjare-726377334/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Darshan Ganjare. All rights reserved.</p>
+      <span class="legal-links"><a href="../privacy-policy.html">Privacy Policy</a><a href="../cookie-policy.html">Cookie Policy</a><a href="../cookie-policy.html" data-open-privacy>Cookie Settings</a></span>
+      <a href="#top" class="btn btn-outline btn-sm" data-top>Back to top</a>
+    </div>
+  </footer>
+
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image preview"><button type="button" class="lb-close" aria-label="Close image">&times;</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="to-top" id="to-top" type="button" aria-label="Scroll to top"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+  <script>window.PRIVACY_BASE="../";</script>
+  <script src="../js/privacy.js"></script>
+  <script src="../js/project.js"></script>
+</body>
+</html>

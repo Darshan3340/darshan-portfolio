@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SEO:start -->
+  <title>TrafficFlow AI: Traffic Congestion Analysis | Darshan Ganjare</title>
+  <meta name="description" content="Hackathon project: a map-based traffic management prototype for Nagpur City that visualizes congestion, compares routes and shows adaptive signal timing.">
+  <meta name="author" content="Darshan Ganjare">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Darshan Ganjare | Portfolio">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="TrafficFlow AI: Traffic Congestion Analysis | Darshan Ganjare">
+  <meta property="og:description" content="Hackathon project: a map-based traffic management prototype for Nagpur City that visualizes congestion, compares routes and shows adaptive signal timing.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TrafficFlow AI: Traffic Congestion Analysis | Darshan Ganjare">
+  <meta name="twitter:description" content="Hackathon project: a map-based traffic management prototype for Nagpur City that visualizes congestion, compares routes and shows adaptive signal timing.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CreativeWork","name":"TrafficFlow AI – Intelligent Traffic Management & Congestion Analysis","description":"Hackathon project: a map-based traffic management prototype for Nagpur City that visualizes congestion, compares routes and shows adaptive signal timing.","author":{"@type":"Person","name":"Darshan Ganjare"},"inLanguage":"en"}]}</script>
+  <!-- SEO:end -->
+  <meta name="theme-color" content="#090B18">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="tf-page" id="top">
+  <a class="skip-link" href="#overview-start">Skip to content</a>
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="../index.html" class="brand" aria-label="Darshan Ganjare, home">
+        <span class="logo">DG</span><span class="brand-name">Darshan Ganjare</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#skills">Skills</a></li>
+        <li><a href="../index.html#projects" class="active">Projects</a></li>
+        <li><a href="../index.html#experience">Internship</a></li>
+        <li><a href="../index.html#certifications">Certificates</a></li>
+        <li><a href="../index.html#education">Education</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+    <!-- ============ 1. HERO ============ -->
+    <section class="tf-hero" aria-labelledby="tf-title">
+      <div class="glow glow-a" aria-hidden="true"></div>
+      <div class="container tf-hero-grid">
+        <div>
+          <span class="badge reveal"><span class="badge-code">&lt;/&gt;</span> Hackathon Project</span>
+          <h1 id="tf-title" class="reveal">TrafficFlow AI – Intelligent Traffic Management &amp; Congestion Analysis</h1>
+          <p class="tf-sub reveal">An intelligent, map-based traffic management prototype designed to analyze traffic congestion, visualize road conditions, and demonstrate adaptive traffic signal timing for Nagpur City.</p>
+          <p class="tf-intro reveal">TrafficFlow AI was built as a hackathon project. It shows the Nagpur road network on a map, colour-codes traffic conditions, compares routes and demonstrates how green signal time can follow traffic density.</p>
+          <div class="btn-row reveal"><a class="btn btn-primary" href="../index.html#projects">&larr; Back to Portfolio</a><a class="btn btn-outline" href="#gallery">View Gallery</a></div>
+        </div>
+        <div class="reveal"><button type="button" class="tf-shot zoom" data-caption="Dashboard: network status summary, the Nagpur Urban Network map (12 intersections, 16 segments) and the segment congestion list." aria-label="View larger: TrafficFlow AI dashboard with network status, Nagpur Urban Network map and segment congestion list"><img src="../assets/images/projects/trafficflow/dashboard-overview.webp" alt="TrafficFlow AI dashboard with network status, Nagpur Urban Network map and segment congestion list" width="1917" height="907" fetchpriority="high" decoding="async"></button></div>
+      </div>
+    </section>
+
+    <!-- ============ 2. PROBLEM ============ -->
+    <section class="section" id="problem" aria-labelledby="problem-title"><span id="overview-start"></span>
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">The problem</span><h2 id="problem-title">Problem Statement – <span class="grad">Traffic Congestion in Nagpur City</span></h2></header>
+        <div class="tf-prose reveal">
+          <p>Traffic congestion is a major urban transportation challenge in Nagpur City, particularly around busy roads, major intersections, and traffic signal junctions.</p>
+          <p>Traditional traffic signal systems generally operate using fixed timing schedules, which do not always consider the actual traffic density on individual roads. As a result:</p>
+          <ul class="tf-list">
+            <li>Highly congested roads may experience long vehicle queues.</li>
+            <li>Roads with fewer vehicles may receive unnecessary green signal time.</li>
+            <li>Unequal distribution of signal timings can increase waiting time.</li>
+            <li>Commuters may experience delays due to inefficient traffic flow.</li>
+            <li>Lack of centralized traffic visualization makes it difficult to understand congestion across different routes.</li>
+          </ul>
+          <div class="callout"><h3>Proposed Problem Statement</h3><p>To develop an intelligent, map-based traffic management and congestion analysis system for Nagpur City that visualizes traffic conditions across different routes, identifies congestion levels, and proposes adaptive traffic signal timing based on traffic density.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. OVERVIEW ============ -->
+    <section class="section alt" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Project overview</span><h2 id="overview-title">A smart traffic management <span class="grad">prototype for Nagpur</span></h2></header>
+        <div class="tf-prose reveal">
+          <p>TrafficFlow AI is a smart traffic management prototype designed specifically for Nagpur City. The project uses a Nagpur City map to display road networks, important traffic intersections, traffic signal locations, and different traffic conditions.</p>
+          <p>It provides a visual representation of traffic congestion using three colors:</p>
+        </div>
+        <div class="traffic-cards">
+          <article class="traffic-card low reveal"><h3>Green – Low Traffic</h3><p>Roads with comparatively less congestion and smoother traffic movement.</p></article>
+          <article class="traffic-card mod reveal"><h3>Orange – Moderate Traffic</h3><p>Roads experiencing moderate vehicle density and some traffic delays.</p></article>
+          <article class="traffic-card high reveal"><h3>Red – High Traffic</h3><p>Highly congested roads with heavier vehicle density and potential delays.</p></article>
+        </div>
+        <p class="note-box reveal">The legend on the Live Map screen also separates a <strong>Light</strong> level (20–40%) between free flow (&lt;20%) and moderate (40–60%); heavy/severe traffic is shown above 60%.</p>
+        <figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="The Live Map screen showing the Nagpur Urban Network (12 intersections, 16 segments) with the traffic colour legend underneath." aria-label="View larger: Live Map view of the Nagpur Urban Network with Live Traffic and Heatmap buttons and a traffic colour legend"><img src="../assets/images/projects/trafficflow/live-map.webp" alt="Live Map view of the Nagpur Urban Network with Live Traffic and Heatmap buttons and a traffic colour legend" width="1917" height="904" loading="lazy" decoding="async"></button><figcaption>The Live Map screen showing the Nagpur Urban Network (12 intersections, 16 segments) with the traffic colour legend underneath.</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ 4. DATA ANALYSIS ============ -->
+    <section class="section" id="analysis" aria-labelledby="analysis-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Traffic data analysis</span><h2 id="analysis-title">How traffic conditions are <span class="grad">analyzed</span></h2></header>
+        <div class="tf-prose reveal"><p>Traffic conditions are analyzed across selected Nagpur routes and intersections using the parameters below. Traffic analysis helps identify routes with minimum and maximum congestion.</p></div>
+        <div class="table-wrap reveal"><table class="tf-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Purpose</th></tr></thead><tbody><tr><td>Vehicle Density</td><td>Understand the number of vehicles on a route.</td></tr><tr><td>Traffic Congestion</td><td>Classify roads into different traffic conditions.</td></tr><tr><td>Route Comparison</td><td>Compare traffic levels across alternative routes.</td></tr><tr><td>Signal Locations</td><td>Identify traffic signal intersections.</td></tr><tr><td>Signal Timing</td><td>Allocate green signal duration based on congestion.</td></tr><tr><td>Traffic Distribution</td><td>Understand differences between busy and less busy routes.</td></tr></tbody></table></div>
+        <p class="note-box reveal" style="margin-top:1.2rem">This page does not claim any traffic dataset, vehicle count, accuracy figure or real-time data collection method beyond what the screenshots below show.</p>
+      </div>
+    </section>
+
+    <!-- ============ 5. METHODS ============ -->
+    <section class="section alt" id="methods" aria-labelledby="methods-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Analysis and visualization</span><h2 id="methods-title">Analysis and visualization <span class="grad">methods</span></h2></header>
+        <h3 class="tf-sub-h reveal">A. Nagpur City Map Visualization</h3>
+        <div class="tf-prose reveal"><ul class="tf-list">
+          <li>Displaying the geographical map of Nagpur.</li>
+          <li>Highlighting selected roads and traffic intersections.</li>
+          <li>Clearly indicating traffic signal locations.</li>
+          <li>Displaying traffic conditions using colored routes.</li></ul></div>
+        <div class="tf-figs-2"><figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="Dashboard map: intersections coloured by congestion level, next to the segment congestion list." aria-label="View larger: Dashboard map with intersections coloured by congestion level and per-segment congestion percentages"><img src="../assets/images/projects/trafficflow/dashboard-map-segments.webp" alt="Dashboard map with intersections coloured by congestion level and per-segment congestion percentages" width="1917" height="904" loading="lazy" decoding="async"></button><figcaption>Dashboard map: intersections coloured by congestion level, next to the segment congestion list.</figcaption></figure><figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="Live Map: the same network in the Live Traffic view, with the heatmap option and colour legend." aria-label="View larger: Live Map view of the Nagpur Urban Network with Live Traffic and Heatmap buttons and a traffic colour legend"><img src="../assets/images/projects/trafficflow/live-map.webp" alt="Live Map view of the Nagpur Urban Network with Live Traffic and Heatmap buttons and a traffic colour legend" width="1917" height="904" loading="lazy" decoding="async"></button><figcaption>Live Map: the same network in the Live Traffic view, with the heatmap option and colour legend.</figcaption></figure></div>
+
+        <h3 class="tf-sub-h reveal">B. Minimum and Maximum Traffic Route Analysis</h3>
+        <div class="tf-prose reveal"><ul class="tf-list">
+          <li>Green routes represent comparatively minimum traffic.</li>
+          <li>Orange routes represent moderate traffic.</li>
+          <li>Red routes represent maximum traffic.</li>
+          <li>Alternative routes are compared to identify less congested travel paths.</li></ul></div>
+        <div class="tf-figs-2"><figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="Route Optimizer: a route between two intersections is highlighted on the map, with each route segment labelled by its congestion level." aria-label="View larger: Route Optimizer screen with a highlighted route between two Nagpur intersections and a list of route segments"><img src="../assets/images/projects/trafficflow/route-optimizer.webp" alt="Route Optimizer screen with a highlighted route between two Nagpur intersections and a list of route segments" width="1917" height="902" loading="lazy" decoding="async"></button><figcaption>Route Optimizer: a route between two intersections is highlighted on the map, with each route segment labelled by its congestion level.</figcaption></figure><figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="Dashboard: a highlighted route on the map and the daily traffic pattern chart comparing congestion with speed." aria-label="View larger: Dashboard scrolled to show a highlighted route, live alerts and the daily traffic pattern chart"><img src="../assets/images/projects/trafficflow/dashboard-route-daily-pattern.webp" alt="Dashboard scrolled to show a highlighted route, live alerts and the daily traffic pattern chart" width="1917" height="905" loading="lazy" decoding="async"></button><figcaption>Dashboard: a highlighted route on the map and the daily traffic pattern chart comparing congestion with speed.</figcaption></figure></div>
+
+        <h3 class="tf-sub-h reveal">C. Traffic Signal Visualization</h3>
+        <div class="tf-prose reveal"><ul class="tf-list">
+          <li>Traffic signals are displayed at selected Nagpur intersections.</li>
+          <li>Traffic signal status is shown for each intersection.</li>
+          <li>Different signal phases are represented visually.</li>
+          <li>The visualization demonstrates how signal timing changes according to traffic congestion.</li></ul></div>
+        <figure class="tf-fig reveal"><button type="button" class="zoom" data-caption="Signals: an AI-adaptive signal control card for every intersection, showing the current signal phase and a countdown." aria-label="View larger: Signals tab showing AI-adaptive signal control cards for each intersection"><img src="../assets/images/projects/trafficflow/signals.webp" alt="Signals tab showing AI-adaptive signal control cards for each intersection" width="1917" height="907" loading="lazy" decoding="async"></button><figcaption>Signals: an AI-adaptive signal control card for every intersection, showing the current signal phase and a countdown.</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ 6. ADAPTIVE SIGNALS ============ -->
+    <section class="section" id="solution" aria-labelledby="solution-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Proposed solution</span><h2 id="solution-title">Adaptive Traffic <span class="grad">Signal Management</span></h2></header>
+        <div class="tf-prose reveal"><p>TrafficFlow AI demonstrates an adaptive signal timing mechanism. Instead of assigning equal green signal durations to every traffic direction, the proposed mechanism allocates green time according to observed or configured traffic density.</p></div>
+        <h3 class="tf-sub-h reveal">Illustrative Signal Timing</h3>
+        <div class="timing-cards">
+          <article class="timing-card high reveal"><h3>High Congestion</h3><span class="secs">60 <small>Seconds</small></span><span class="tag">Illustrative example</span></article>
+          <article class="timing-card mod reveal"><h3>Moderate Congestion</h3><span class="secs">40 <small>Seconds</small></span><span class="tag">Illustrative example</span></article>
+          <article class="timing-card low reveal"><h3>Low Congestion</h3><span class="secs">20 <small>Seconds</small></span><span class="tag">Illustrative example</span></article>
+        </div>
+        <p class="note-box reveal"><strong>Illustrative only.</strong> These values explain the idea. They are not measured or deployed signal timings.</p>
+        <h3 class="tf-sub-h reveal">How It Works</h3>
+        <ol class="steps tf-prose">
+          <li class="reveal">Analyze traffic density across different directions at an intersection.</li>
+          <li class="reveal">Identify which direction has higher congestion.</li>
+          <li class="reveal">Assign comparatively more green signal time to the highly congested direction.</li>
+          <li class="reveal">Allocate comparatively less green signal time to directions with lower traffic.</li>
+          <li class="reveal">Repeat the process as traffic conditions change.</li>
+        </ol>
+        <div class="tf-prose reveal"><p>This approach aims to reduce unnecessary waiting time and improve traffic distribution.</p></div>
+        <div class="signal-demo reveal">
+          <div class="traffic-light" role="img" aria-label="Traffic signal with red, yellow and green lights cycling"><i></i><i></i><i></i></div>
+          <p>Signal phases shown as red, yellow and green indicators (illustration). In the application, the Signals tab shows a card for each intersection with its current phase and countdown.</p>
+        </div>
+        <p class="note-box reveal"><strong>Real-world note:</strong> traffic signal optimization must also consider pedestrian crossings, minimum green times, safety clearance intervals, and maximum cycle limits.</p>
+      </div>
+    </section>
+
+    <!-- ============ 7. CONTRIBUTION ============ -->
+    <section class="section alt" id="contribution" aria-labelledby="contribution-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">My role</span><h2 id="contribution-title">My Contribution to <span class="grad">TrafficFlow AI</span></h2></header>
+        <div class="tf-prose reveal"><ul class="tf-list">
+          <li>Contributed to the development of TrafficFlow AI, a smart traffic management prototype focused on traffic congestion analysis in Nagpur City.</li>
+          <li>Worked on visualizing Nagpur's road network, traffic signal locations, and congestion conditions using color-coded routes.</li>
+          <li>Contributed to traffic data analysis and comparison of minimum, moderate, and maximum congestion routes.</li>
+          <li>Helped implement the adaptive traffic signal timing concept, allocating comparatively more green signal time to congested routes.</li>
+          <li>Collaborated with team members to develop and demonstrate a map-based traffic management solution during the hackathon.</li></ul></div>
+      </div>
+    </section>
+
+    <!-- ============ 8. BENEFITS ============ -->
+    <section class="section" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Expected benefits</span><h2 id="benefits-title">Expected benefits and <span class="grad">proposed outcomes</span></h2><p>These are expected benefits of the approach. They are not measured results.</p></header>
+        <div class="info-grid"><article class="info-card reveal"><span class="ico">01</span><h3>Route visualization</h3><p>Better visualization of traffic conditions across selected Nagpur routes.</p></article><article class="info-card reveal"><span class="ico">02</span><h3>Less congested routes</h3><p>Identification of comparatively less congested routes.</p></article><article class="info-card reveal"><span class="ico">03</span><h3>Intersection insight</h3><p>Improved understanding of traffic distribution at intersections.</p></article><article class="info-card reveal"><span class="ico">04</span><h3>Adaptive green time</h3><p>More efficient allocation of green signal time through adaptive timing logic.</p></article><article class="info-card reveal"><span class="ico">05</span><h3>Shorter waiting</h3><p>Potential reduction in unnecessary vehicle waiting time.</p></article><article class="info-card reveal"><span class="ico">06</span><h3>Future systems</h3><p>A foundation for future intelligent transportation systems.</p></article></div>
+      </div>
+    </section>
+
+    <!-- ============ 9. LIMITATIONS ============ -->
+    <section class="section alt" id="limitations" aria-labelledby="limits-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Limitations</span><h2 id="limits-title">Project <span class="grad">limitations</span></h2></header>
+        <div class="info-grid"><article class="info-card reveal"><span class="ico">01</span><h3>Traffic Data Availability</h3><p>Accuracy depends on the quality and freshness of traffic data.</p></article><article class="info-card reveal"><span class="ico">02</span><h3>Limited Geographical Coverage</h3><p>The prototype may cover only selected Nagpur roads and intersections.</p></article><article class="info-card reveal"><span class="ico">03</span><h3>Signal Integration</h3><p>Displaying signals on a map does not mean the system is connected to physical traffic controllers.</p></article><article class="info-card reveal"><span class="ico">04</span><h3>Timing Optimization</h3><p>Actual signal timings require testing against real traffic conditions and safety requirements.</p></article><article class="info-card reveal"><span class="ico">05</span><h3>External Factors</h3><p>Accidents, road construction, weather, and special events can change congestion patterns.</p></article><article class="info-card reveal"><span class="ico">06</span><h3>Scalability</h3><p>City-wide implementation would require reliable data collection and infrastructure.</p></article></div>
+      </div>
+    </section>
+
+    <!-- ============ 10. TECHNOLOGIES ============ -->
+    <section class="section" id="technologies" aria-labelledby="tech-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Technologies</span><h2 id="tech-title">Technologies &amp; <span class="grad">Tools</span></h2><p>Only items named in the application screenshots are listed here.</p></header>
+        <div class="grid-2">
+          <article class="card skill reveal"><span class="ico">AL</span><h3>Algorithms and models</h3><ul class="tags"><li>Dijkstra's algorithm (Route Optimizer)</li><li>XGBoost + LSTM ensemble (AI Traffic Prediction)</li></ul></article>
+          <article class="card skill reveal"><span class="ico">UI</span><h3>Application interface</h3><ul class="tags"><li>Interactive network map</li><li>Prediction and traffic charts</li><li>Signal status cards</li><li>Data tables</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11. GALLERY ============ -->
+    <section class="section alt" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Gallery</span><h2 id="gallery-title">Project Implementation <span class="grad">Gallery</span></h2><p>Screenshots of the prototype. The interface appears under the working name "UrbanFlow AI". Click an image to view it larger.</p></header>
+        <div class="gallery-grid"><figure class="reveal"><button type="button" class="zoom" data-caption="Dashboard: network status summary, the Nagpur Urban Network map (12 intersections, 16 segments) and the segment congestion list." aria-label="View larger: TrafficFlow AI dashboard with network status, Nagpur Urban Network map and segment congestion list"><img src="../assets/images/projects/trafficflow/dashboard-overview.webp" alt="TrafficFlow AI dashboard with network status, Nagpur Urban Network map and segment congestion list" width="1917" height="907" loading="lazy" decoding="async"></button><figcaption>Dashboard: network status summary, the Nagpur Urban Network map (12 intersections, 16 segments) and the segment congestion list.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="Dashboard: intersections on the network map coloured by congestion level, with congestion percentages for each segment." aria-label="View larger: Dashboard map with intersections coloured by congestion level and per-segment congestion percentages"><img src="../assets/images/projects/trafficflow/dashboard-map-segments.webp" alt="Dashboard map with intersections coloured by congestion level and per-segment congestion percentages" width="1917" height="904" loading="lazy" decoding="async"></button><figcaption>Dashboard: intersections on the network map coloured by congestion level, with congestion percentages for each segment.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="Live Map: Live Traffic and Heatmap views with a legend for free flow, light, moderate and heavy/severe traffic." aria-label="View larger: Live Map view of the Nagpur Urban Network with Live Traffic and Heatmap buttons and a traffic colour legend"><img src="../assets/images/projects/trafficflow/live-map.webp" alt="Live Map view of the Nagpur Urban Network with Live Traffic and Heatmap buttons and a traffic colour legend" width="1917" height="904" loading="lazy" decoding="async"></button><figcaption>Live Map: Live Traffic and Heatmap views with a legend for free flow, light, moderate and heavy/severe traffic.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="Route Optimizer (Dijkstra): choose a start and destination, avoid high congestion, and view the highlighted route with its segments." aria-label="View larger: Route Optimizer screen with a highlighted route between two Nagpur intersections and a list of route segments"><img src="../assets/images/projects/trafficflow/route-optimizer.webp" alt="Route Optimizer screen with a highlighted route between two Nagpur intersections and a list of route segments" width="1917" height="902" loading="lazy" decoding="async"></button><figcaption>Route Optimizer (Dijkstra): choose a start and destination, avoid high congestion, and view the highlighted route with its segments.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="Dashboard (scrolled): a highlighted route on the map, live alerts and the daily traffic pattern chart comparing congestion with speed." aria-label="View larger: Dashboard scrolled to show a highlighted route, live alerts and the daily traffic pattern chart"><img src="../assets/images/projects/trafficflow/dashboard-route-daily-pattern.webp" alt="Dashboard scrolled to show a highlighted route, live alerts and the daily traffic pattern chart" width="1917" height="905" loading="lazy" decoding="async"></button><figcaption>Dashboard (scrolled): a highlighted route on the map, live alerts and the daily traffic pattern chart comparing congestion with speed.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="Signals: AI-adaptive signal control cards for each intersection showing the current signal state and a countdown." aria-label="View larger: Signals tab showing AI-adaptive signal control cards for each intersection"><img src="../assets/images/projects/trafficflow/signals.webp" alt="Signals tab showing AI-adaptive signal control cards for each intersection" width="1917" height="907" loading="lazy" decoding="async"></button><figcaption>Signals: AI-adaptive signal control cards for each intersection showing the current signal state and a countdown.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="AI Predict: traffic prediction for a selected segment (XGBoost + LSTM ensemble), a 15-minute prediction table and a speed forecast chart." aria-label="View larger: AI Predict tab with a segment prediction chart, 15-minute prediction table and speed forecast"><img src="../assets/images/projects/trafficflow/ai-predict.webp" alt="AI Predict tab with a segment prediction chart, 15-minute prediction table and speed forecast" width="1917" height="907" loading="lazy" decoding="async"></button><figcaption>AI Predict: traffic prediction for a selected segment (XGBoost + LSTM ensemble), a 15-minute prediction table and a speed forecast chart.</figcaption></figure><figure class="reveal"><button type="button" class="zoom" data-caption="Admin: intersection registry listing IDs, names, coordinates, lanes, congestion and status." aria-label="View larger: Admin tab with the intersection registry table"><img src="../assets/images/projects/trafficflow/admin-registry.webp" alt="Admin tab with the intersection registry table" width="1917" height="905" loading="lazy" decoding="async"></button><figcaption>Admin: intersection registry listing IDs, names, coordinates, lanes, congestion and status.</figcaption></figure></div>
+      </div>
+    </section>
+
+    <!-- ============ 12. CERTIFICATE ============ -->
+    <section class="section" id="certificate" aria-labelledby="cert-title">
+      <div class="container">
+        <header class="section-head reveal"><span class="eyebrow">Recognition</span><h2 id="cert-title">Hackathon <span class="grad">Certificate</span></h2></header>
+        <figure class="tf-fig cert-fig reveal">
+          <button type="button" class="zoom" data-caption="Hackathon Participation Certificate: Certificate of Participation for the Hackathon in TECH-AURA 2026, an Intercollegiate Technical Competition conducted by the Department of Artificial Intelligence &amp; Data Science, held on 24th &amp; 25th March 2026 at K.D.K. College of Engineering, Nagpur." aria-label="View larger: Hackathon participation certificate"><img src="../assets/images/projects/trafficflow/hackathon-certificate.webp" alt="Certificate of Participation for the Hackathon in TECH-AURA 2026, held on 24th and 25th March 2026 at K.D.K. College of Engineering, Nagpur" width="2000" height="1419" loading="lazy" decoding="async"></button>
+          <figcaption>Hackathon Participation Certificate: Certificate of Participation for the Hackathon in TECH-AURA 2026, an Intercollegiate Technical Competition conducted by the Department of Artificial Intelligence &amp; Data Science, held on 24th &amp; 25th March 2026 at K.D.K. College of Engineering, Nagpur.</figcaption>
+        </figure>
+        <p class="cert-actions"><a class="btn btn-outline btn-sm" href="../assets/certificates/tech-aura-hackathon-2026.pdf" target="_blank" rel="noopener noreferrer">Open certificate PDF</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ SECTION 12: FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="f-brand">
+        <a href="../index.html" class="brand" aria-label="Darshan Ganjare, home"><span class="logo">DG</span><span class="brand-name">Darshan Ganjare</span></a>
+        <p class="f-title">Python Developer | Data Analyst | AI/ML Enthusiast</p>
+        <p>Information Technology student building practical solutions with Python, data analytics and artificial intelligence.</p>
+        <div class="socials small">
+          <a href="https://github.com/Darshan3340" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a>
+          <a href="https://www.linkedin.com/in/darshan-ganjare-726377334/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56z"/></svg></a>
+          <a href="mailto:darshanganjare002@gmail.com" aria-label="Email Darshan Ganjare"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <nav class="f-col" aria-label="Quick links"><h3>Quick links</h3>
+        <a href="../index.html">Home</a><a href="../index.html#about">About</a><a href="../index.html#skills">Skills</a><a href="../index.html#projects">Projects</a><a href="../index.html#contact">Contact</a></nav>
+      <nav class="f-col" aria-label="Portfolio sections"><h3>Portfolio</h3>
+        <a href="../index.html#experience">Internship</a><a href="../index.html#education">Education</a><a href="../index.html#certifications">Certificates</a><a href="../index.html#achievements">Achievements</a><a href="../index.html#resume">Resume</a></nav>
+      <div class="f-col"><h3>Get in touch</h3>
+        <a href="mailto:darshanganjare002@gmail.com">darshanganjare002@gmail.com</a>
+        <a href="https://github.com/Darshan3340" target="_blank" rel="noopener noreferrer">github.com/Darshan3340</a>
+        <a href="https://www.linkedin.com/in/darshan-ganjare-726377334/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Darshan Ganjare. All rights reserved.</p>
+      <span class="legal-links"><a href="../privacy-policy.html">Privacy Policy</a><a href="../cookie-policy.html">Cookie Policy</a><a href="../cookie-policy.html" data-open-privacy>Cookie Settings</a></span>
+      <a href="#top" class="btn btn-outline btn-sm" data-top>Back to top</a>
+    </div>
+  </footer>
+
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image preview"><button type="button" class="lb-close" aria-label="Close image">&times;</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="to-top" id="to-top" type="button" aria-label="Scroll to top"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+  <script>window.PRIVACY_BASE="../";</script>
+  <script src="../js/privacy.js"></script>
+  <script src="../js/project.js"></script>
+</body>
+</html>
